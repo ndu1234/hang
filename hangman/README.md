@@ -34,12 +34,22 @@ hangman/
 
 ## running locally
 
+### option 1: open directly (quickest)
+
+1. Open the project folder.
+2. Open `hangman.html` in your browser (double-click it, or right click → Open With).
+
+### option 2: run with a local server (recommended)
+
 ```bash
-git clone https://github.com/ndu1234/hangman.git
-cd hangman
-open hangman.html   # macOS
-# or double-click hangman.html in your file explorer
+git clone https://github.com/ndu1234/hang.git
+cd hang
+python3 -m http.server 8000
 ```
+
+Then open:
+
+`http://localhost:8000/hangman/hangman.html`
 
 ## built with
 
